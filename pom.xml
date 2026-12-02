@@ -8,6 +8,6 @@
     <properties>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <maven.compiler.release>27</maven.compiler.release>
-        <exec.mainClass>com.mycompany.kanjinumericconverter.KanjiNumericConverter</exec.mainClass>
+        <exec.mainClass>com.mycompany.kanjinumericconverter.KanjiNumericConverterMain</exec.mainClass>
     </properties>
 </project>
